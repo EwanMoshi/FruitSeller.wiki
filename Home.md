@@ -14,3 +14,4 @@ Different Day Ideas/Writing On The Wall
 - Kill me
 - Escape
 - You wake up and you hear people talking. "There's no-one here". As you wake up, you can hear them walking downstairs and outside the front door.
+- One day there are dead bodies pinned to the roof.
